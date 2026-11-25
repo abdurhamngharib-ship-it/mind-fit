@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <!-- إعدادات الصفحة والخطوط والمكتبات الخارجية -->
+  <title>
+   MindFit &mdash; صحتك العقلية تبدأ من هنا
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header>
+   <div class="wrap nav">
+    <div class="brand" onclick="show('home')">
+     <img alt="MindFit" class="logo" src="assets/image-b7e6cb389f.png"/>
+     <span>
+      MindFit
+      <small>
+       اللياقة العقلية
+      </small>
+     </span>
+    </div>
+    <nav class="navlinks">
+     <button onclick="show('home')">
+      الرئيسية
+     </button>
+     <button onclick="document.getElementById('services').scrollIntoView()">
+      الخدمات
+     </button>
+     <button onclick="document.getElementById('reviews').scrollIntoView()">
+      آراء المستخدمين
+     </button>
+    </nav>
+    <div class="navbtns" id="navbtns">
+     <button class="btn outline" onclick="show('login')">
+      تسجيل الدخول
+     </button>
+     <button class="btn primary" onclick="show('signup')">
+      ابدأ الآن
+     </button>
+    </div>
+   </div>
+  </header>
+  <!-- بداية المحتوى الرئيسي للموقع -->
+  <main>
+   <!-- الصفحة الرئيسية والخدمات وآراء المستخدمين -->
+   <section class="page" id="home">
+    <div class="wrap hero">
+     <div class="hero-art">
+      <img alt="شعار MindFit بالمخ المداري" class="brain-hero" src="assets/image-6d2e70d401.png"/>
+     </div>
+     <div class="hero-card">
+      <span class="tag">
+       تطبيق اللياقة العقلية
+      </span>
+      <h1>
+       صحتك العقلية
+       <br/>
+       تبدأ من هنا
+      </h1>
+      <p>
+       منصة متكاملة لدعم صحتك العقلية يومياً، نوفر لك رحلة مخصصة بكل أدواتها لتحقيق الأفضل.
+      </p>
+      <div class="hero-actions">
+       <button class="btn dark" onclick="show('signup')">
+        ابدأ رحلتك الآن &larr;
+       </button>
+       <button class="btn outline" onclick="document.getElementById('services').scrollIntoView()">
+        شاهد كيف تعمل ▷
+       </button>
+      </div>
+      <div class="rating">
+       <span>
+        +12,000 مستخدم
+       </span>
+       <span class="stars">
+        &starf;&starf;&starf;&starf;&starf;
+       </span>
+       <b>
+        4.8/5
+       </b>
+      </div>
+     </div>
+    </div>
+    <section class="section wrap" id="services">
+     <div class="section-head">
+      <h2>
+       خدماتنا مصممة لتقوية
+       <br/>
+       عقلك
+      </h2>
+      <p>
+       أدوات وخدمات متكاملة لمساعدتك في كل خطوة نحو توازن عقلي أفضل
+      </p>
+     </div>
+     <div class="cards">
+      <article class="service">
+       <div class="iconbubble">
+        <i class="fa-solid fa-chart-line">
+        </i>
+       </div>
+       <h3>
+        تتبع الأداء الذهني
+       </h3>
+       <p>
+        سجل تطورك وتابع نتائجك الذهنية مع أفضل تقارير تساعدك على تحسين أدائك.
+       </p>
+       <button class="more" onclick="show('signup')">
+        تعرف أكثر &larr;
+       </button>
+      </article>
+      <article class="service">
+       <div class="iconbubble">
+        <i class="fa-solid fa-brain">
+        </i>
+       </div>
+       <h3>
+        تمارين التركيز والذاكرة
+       </h3>
+       <p>
+        تمارين عقلية موجهة لتحسين التركيز وتنشيط الذاكرة والقدرات الذهنية.
+       </p>
+       <button class="more" onclick="show('signup')">
+        تعرف أكثر &larr;
+       </button>
+      </article>
+      <article class="service">
+       <div class="iconbubble">
+        <i class="fa-regular fa-circle">
+        </i>
+       </div>
+       <h3>
+        استشارة ذهنية
+       </h3>
+       <p>
+        جلسات فردية مع متخصصين في صحة الدماغ، مصممة لتناسب احتياجاتك.
+       </p>
+       <button class="more" onclick="show('signup')">
+        تعرف أكثر &larr;
+       </button>
+      </article>
+     </div>
+    </section>
+    <section class="testimonials" id="reviews">
+     <div class="wrap">
+      <div class="section-head">
+       <h2>
+        ماذا يقول مستخدمونا
+       </h2>
+       <p>
+        آراء المستخدمين وتجاربهم اليومية في عمل أفضل لتكون دائماً
+       </p>
+      </div>
+      <div class="cards">
+       <article class="review">
+        <div class="stars">
+         &starf;&starf;&starf;&starf;&starf;
+        </div>
+        <p>
+         &laquo;خدمة استشارة المختصين رائعة، وأجدها توجهني لحياة أفضل مع التطبيق.&raquo;
+        </p>
+        <div class="person">
+         <div class="avatar">
+          س
+         </div>
+         <div>
+          سارة أحمد
+          <small>
+           منذ 12 يوم
+          </small>
+         </div>
+        </div>
+       </article>
+       <article class="review">
+        <div class="stars">
+         &starf;&starf;&starf;&starf;&starf;
+        </div>
+        <p>
+         &laquo;واجهة سهلة وبسيطة ومجموعة مميزة من التمارين، أنصح بها لكل من يبحث عن التقدم.&raquo;
+        </p>
+        <div class="person">
+         <div class="avatar">
+          م
+         </div>
+         <div>
+          محمد الدسوقي
+          <small>
+           منذ 7 أيام
+          </small>
+         </div>
+        </div>
+       </article>
+       <article class="review">
+        <div class="stars">
+         &starf;&starf;&starf;&starf;&starf;
+        </div>
+        <p>
+         &laquo;التطبيق ممتاز وساعدني أتابع تقدمي في التركيز بعد أسبوع من الاستخدام.&raquo;
+        </p>
+        <div class="person">
+         <div class="avatar">
+          ي
+         </div>
+         <div>
+          يوسف سالم
+          <small>
+           منذ 4 أيام
+          </small>
+         </div>
+        </div>
+       </article>
+      </div>
+     </div>
+    </section>
+    <footer>
+     <div class="wrap footgrid">
+      <div>
+       <div class="brand brand-light" onclick="show('home')">
+        MindFit
+       </div>
+       <p>
+        منصة متكاملة لدعم الصحة العقلية بمحتوى متخصص وتمارين.
+       </p>
+      </div>
+      <div>
+       <h4>
+        روابط سريعة
+       </h4>
+       <a href="#" onclick="show('home')">
+        الرئيسية
+       </a>
+       <a href="#services">
+        الخدمات
+       </a>
+       <a href="#reviews">
+        آراء المستخدمين
+       </a>
+      </div>
+      <div>
+       <h4>
+        الدعم
+       </h4>
+       <a href="#">
+        مركز المساعدة
+       </a>
+       <a href="#">
+        تواصل معنا
+       </a>
+      </div>
+      <div>
+       <h4>
+        حمل التطبيق
+       </h4>
+       <span class="store">
+         App Store
+       </span>
+       <span class="store">
+        ▶ Google Play
+       </span>
+      </div>
+     </div>
+    </footer>
+   </section>
+   <!-- صفحة إنشاء حساب جديد -->
+   <section class="page hide" id="signup">
+    <div class="auth">
+     <aside class="auth-left">
+      <div class="art-top">
+       <img alt="شعار المخ المنقسم MindFit" class="brain-hero" src="assets/image-1542add1df.png"/>
+      </div>
+      <div class="art-bottom">
+       <h2>
+        ابدأ رحلتك نحو صحة ذهنية أفضل
+       </h2>
+       <p>
+        انضم إلى مجتمعنا المهتم بالتعلم والتركيز الذهني، وابدأ في بناء عادات يومية لصحتك العقلية.
+       </p>
+       <div class="chips">
+        <span class="chip">
+         &bull; تمارين مخصصة
+        </span>
+        <span class="chip">
+         &bull; مجتمع داعم
+        </span>
+       </div>
+      </div>
+     </aside>
+     <div class="auth-right">
+      <form class="formbox" onsubmit="signup(event)">
+       <div class="formbrand">
+        <span class="brand">
+         MindFit
+        </span>
+        <svg class="logo" viewbox="0 0 100 100">
+         <path d="M48 15C25 0 10 24 20 40 3 53 19 77 38 72 43 92 50 86 50 72V20Z" fill="#70d7b6">
+         </path>
+         <path d="M52 15C75 0 90 24 80 40 97 53 81 77 62 72 57 92 50 86 50 72V20Z" fill="#0c303b">
+         </path>
+         <path d="M50 22v52" stroke="white" stroke-width="4">
+         </path>
+        </svg>
+       </div>
+       <h1>
+        إنشاء حساب
+       </h1>
+       <p class="subtitle">
+        أنشئ حساباً جديداً لبدء رحلتك مع MindFit
+       </p>
+       <div class="field">
+        <label>
+         الاسم الكامل
+        </label>
+        <input autocomplete="name" placeholder="أدخل اسمك بالكامل" required=""/>
+       </div>
+       <div class="field">
+        <label>
+         البريد الإلكتروني
+        </label>
+        <input autocomplete="email" placeholder="example@mail.com" required="" type="email"/>
+       </div>
+       <div class="twocol">
+        <div class="field">
+         <label>
+          كلمة المرور
+         </label>
+         <input minlength="6" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" required="" type="password"/>
+        </div>
+        <div class="field">
+         <label>
+          تأكيد كلمة المرور
+         </label>
+         <input minlength="6" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" required="" type="password"/>
+        </div>
+       </div>
+       <div class="form-options">
+        <label>
+         <input required="" type="checkbox"/>
+         أوافق على الشروط وسياسة الخصوصية
+        </label>
+       </div>
+       <button class="btn primary full">
+        إنشاء حساب
+       </button>
+       <div class="or">
+        أو التسجيل عبر
+       </div>
+       <div class="social">
+        <button onclick="demoSocialLogin('Google')" type="button">
+         Google
+         <b class="google-letter">
+          G
+         </b>
+        </button>
+        <button onclick="demoSocialLogin('Apple')" type="button">
+         Apple 
+        </button>
+       </div>
+       <div class="formfoot">
+        لديك حساب بالفعل؟
+        <a href="#" onclick="show('login');return false">
+         تسجيل الدخول
+        </a>
+       </div>
+       <p class="form-note">
+        ملاحظة: أزرار Google وApple تعمل كتجربة محلية؛ الربط الحقيقي يحتاج إعداد OAuth.
+       </p>
+      </form>
+     </div>
+    </div>
+   </section>
+   <!-- صفحة تسجيل الدخول -->
+   <section class="page hide" id="login">
+    <div class="auth">
+     <aside class="auth-left">
+      <div class="art-top">
+       <img alt="شعار المخ المنقسم MindFit" class="brain-hero" src="assets/image-1542add1df.png"/>
+      </div>
+      <div class="art-bottom">
+       <h2>
+        عودة رائعة لذهنك
+       </h2>
+       <p>
+        استمتع بتجربة تأمل فريدة تساعدك على استعادة صفاء ذهنك وتركيزك.
+       </p>
+       <div class="chips">
+        <span class="chip">
+         &bull; تقدمك محفوظ
+        </span>
+        <span class="chip">
+         &bull; خطتك الشخصية
+        </span>
+       </div>
+      </div>
+     </aside>
+     <div class="auth-right">
+      <form class="formbox" onsubmit="login(event)">
+       <div class="formbrand">
+        <span class="brand">
+         MindFit
+        </span>
+       </div>
+       <h1>
+        تسجيل الدخول
+       </h1>
+       <p class="subtitle">
+        يسعدنا وجودك، سجّل الدخول للمتابعة
+       </p>
+       <div class="field">
+        <label>
+         البريد الإلكتروني
+        </label>
+        <input placeholder="example@mail.com" required="" type="email"/>
+       </div>
+       <div class="field">
+        <label>
+         كلمة المرور
+        </label>
+        <input placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" required="" type="password"/>
+       </div>
+       <div class="form-options">
+        <label>
+         <input type="checkbox"/>
+         تذكرني
+        </label>
+        <a href="#" onclick="toast('يرجى التواصل مع الدعم لاستعادة كلمة المرور');return false">
+         نسيت كلمة المرور؟
+        </a>
+       </div>
+       <button class="btn primary full">
+        تسجيل الدخول
+       </button>
+       <div class="or">
+        أو عبر
+       </div>
+       <div class="social">
+        <button onclick="demoSocialLogin('Google')" type="button">
+         Google
+         <b class="google-letter">
+          G
+         </b>
+        </button>
+        <button onclick="demoSocialLogin('Apple')" type="button">
+         Apple 
+        </button>
+       </div>
+       <div class="formfoot">
+        ليس لديك حساب؟
+        <a href="#" onclick="show('signup');return false">
+         إنشاء حساب الآن
+        </a>
+       </div>
+      </form>
+     </div>
+    </div>
+   </section>
+   <!-- لوحة تحكم المستخدم -->
+   <section class="page hide dashboard" id="dashboard">
+    <div class="wrap dashlayout">
+     <aside class="sidebar">
+      <div class="brand" onclick="show('home')">
+       MindFit
+      </div>
+      <div class="side-nav">
+       <button class="sidebtn active">
+        <i class="fa-solid fa-house">
+        </i>
+        لوحة التحكم
+       </button>
+       <button class="sidebtn" onclick="openTab('profile')">
+        <i class="fa-regular fa-user">
+        </i>
+        حسابي
+       </button>
+       <button class="sidebtn" onclick="openTab('reports')">
+        <i class="fa-solid fa-chart-column">
+        </i>
+        التقارير
+       </button>
+       <button class="sidebtn" onclick="openTab('goals')">
+        <i class="fa-solid fa-bullseye">
+        </i>
+        الأهداف
+       </button>
+       <button class="sidebtn" onclick="openTab('settings')">
+        <i class="fa-solid fa-gear">
+        </i>
+        الإعدادات
+       </button>
+       <button class="sidebtn" onclick="logout()">
+        <i class="fa-solid fa-arrow-right-from-bracket">
+        </i>
+        تسجيل الخروج
+       </button>
+      </div>
+     </aside>
+     <div>
+      <div class="dashhead">
+       <div>
+        <h1>
+         صباح الخير،
+         <span data-user-name="">
+          نور
+         </span>
+        </h1>
+        <p>
+         أهلاً بعودتك! جاهز لتحقيق تقدم جديد اليوم؟
+        </p>
+       </div>
+       <span class="avatar">
+        ن
+       </span>
+      </div>
+      <div class="welcome">
+       <div>
+        <span class="tag">
+         يوم جديد
+        </span>
+        <h2>
+         حافظ على مستواك
+        </h2>
+        <p>
+         تم إنجاز 3 أيام متتالية! استمر في رحلتك نحو الأفضل.
+        </p>
+        <button class="btn primary" onclick="toast('تم فتح خطة اليوم')">
+         ابدأ خطة اليوم &larr;
+        </button>
+       </div>
+       <div class="ring">
+        ٧٣٪
+       </div>
+      </div>
+      <div class="stats">
+       <div class="stat">
+        <small>
+         <i class="fa-solid fa-fire">
+         </i>
+         التركيز
+        </small>
+        <strong>
+         ١٢ يوم
+        </strong>
+       </div>
+       <div class="stat">
+        <small>
+         <i class="fa-solid fa-moon">
+         </i>
+         النوم
+        </small>
+        <strong>
+         ٨٧٪
+        </strong>
+       </div>
+       <div class="stat">
+        <small>
+         <i class="fa-regular fa-clock">
+         </i>
+         جلسات
+        </small>
+        <strong>
+         ٢٤ دقيقة
+        </strong>
+       </div>
+       <div class="stat">
+        <small>
+         <i class="fa-solid fa-trophy">
+         </i>
+         المكافآت
+        </small>
+        <strong>
+         ٩٤
+        </strong>
+       </div>
+      </div>
+      <div class="dashgrid">
+       <div>
+        <div class="panel">
+         <h3>
+          تطور الأداء
+         </h3>
+         <svg class="chart" preserveaspectratio="none" viewbox="0 0 600 160">
+          <defs>
+           <lineargradient id="fillChart" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stop-color="#70d7b6" stop-opacity=".35">
+            </stop>
+            <stop offset="1" stop-color="#70d7b6" stop-opacity=".02">
+            </stop>
+           </lineargradient>
+          </defs>
+          <path d="M0 135 C40 125 45 120 75 115 S120 135 155 105 S205 112 245 86 S290 100 330 73 S380 83 420 58 S470 73 510 42 S560 48 600 20 L600 160 L0 160Z" fill="url(#fillChart)">
+          </path>
+          <path d="M0 135 C40 125 45 120 75 115 S120 135 155 105 S205 112 245 86 S290 100 330 73 S380 83 420 58 S470 73 510 42 S560 48 600 20" fill="none" stroke="#35c99b" stroke-linecap="round" stroke-width="3">
+          </path>
+         </svg>
+         <div class="week-days">
+          <span>
+           السبت
+          </span>
+          <span>
+           الإثنين
+          </span>
+          <span>
+           الأربعاء
+          </span>
+          <span>
+           الجمعة
+          </span>
+         </div>
+        </div>
+        <div class="panel">
+         <h3>
+          آخر الأنشطة
+         </h3>
+         <div class="activity">
+          <span class="activityicon">
+           <i class="fa-solid fa-brain">
+           </i>
+          </span>
+          <div>
+           اختبار الذاكرة اليومية
+           <small>
+            اليوم، منذ 7 دقائق
+           </small>
+          </div>
+          <b class="points">
+           +٨٨ نقطة
+          </b>
+         </div>
+         <div class="activity">
+          <span class="activityicon">
+           <i class="fa-solid fa-bolt">
+           </i>
+          </span>
+          <div>
+           تمرين سرعة الانتباه
+           <small>
+            أمس، منذ 3 ساعات
+           </small>
+          </div>
+          <b class="points">
+           +٧١ نقطة
+          </b>
+         </div>
+         <div class="activity">
+          <span class="activityicon">
+           <i class="fa-solid fa-spa">
+           </i>
+          </span>
+          <div>
+           جلسة التأمل العميق
+           <small>
+            أمس، منذ 7 ساعات
+           </small>
+          </div>
+          <b class="points">
+           +٨٢ نقطة
+          </b>
+         </div>
+        </div>
+       </div>
+       <div>
+        <div class="panel">
+         <h3>
+          خطة اليوم
+         </h3>
+         <p class="muted-caption">
+          تمارين مقترحة لتحسين التركيز والذاكرة
+         </p>
+         <div class="activity">
+          <span class="activityicon">
+           <i class="fa-solid fa-brain">
+           </i>
+          </span>
+          <div>
+           تمرين تنشيط الذاكرة
+           <small>
+            ١٠ دقائق
+           </small>
+          </div>
+         </div>
+         <div class="activity">
+          <span class="activityicon">
+           <i class="fa-solid fa-spa">
+           </i>
+          </span>
+          <div>
+           جلسة التأمل
+           <small>
+            ٥ دقائق
+           </small>
+          </div>
+         </div>
+         <button class="btn primary full" onclick="toast('تم بدء خطة التدريب')">
+          ابدأ التدريب
+         </button>
+        </div>
+        <div class="panel">
+         <h3>
+          هدفك الأسبوعي
+         </h3>
+         <p class="muted-caption">
+          أنت تقترب من إكمال هدفك!
+         </p>
+         <div class="goal-track">
+          <div class="goal-fill">
+          </div>
+         </div>
+         <p class="goal-note">
+          ٧ من ١٠ جلسات مكتملة
+         </p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <div class="toast hide" id="toast" role="status">
+  </div>
+  <!-- ربط ملف JavaScript المسؤول عن التفاعل -->
+  <script src="script.js">
+  </script>
+ </body>
+</html>
